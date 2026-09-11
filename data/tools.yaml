@@ -35,3 +35,9 @@ tools:
     links:
       code: "https://github.com/nabobery/veo3-workflow-agents"
     takeaway: "Workflow agents for prompt enhancement and video generation orchestration around Veo3-style APIs."
+
+  - name: OrkasVideoStudio
+    type: "local-first CLI and MCP video toolkit"
+    links:
+      code: "https://github.com/Orkas-AI/Orkas-VideoStudio"
+    takeaway: "MIT-licensed TypeScript toolkit for coding agents to compose, edit, and assemble videos from editable plan.json timelines."
