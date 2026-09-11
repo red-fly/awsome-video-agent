@@ -3,7 +3,7 @@
 Generated from `data/papers.yaml` and `data/tools.yaml`.
 
 - Papers: **77**
-- Tools: **6**
+- Tools: **7**
 
 ## Papers by Primary Category
 
@@ -60,4 +60,5 @@ Generated from `data/papers.yaml` and `data/tools.yaml`.
 | agentic video production system | 1 |
 | all-in-one video understanding, editing, and remaking agent | 1 |
 | coding-agent video editing tool | 1 |
+| local-first CLI and MCP video toolkit | 1 |
 | shorts/reels segmentation agent | 1 |
